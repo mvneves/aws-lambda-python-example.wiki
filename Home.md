@@ -29,6 +29,7 @@ sam --version
 
 <pre>
 git clone https://github.com/mvneves/aws-lambda-python-example
+cd aws-lambda-python-example
 sam build
 sam deploy --guided
 </pre>
