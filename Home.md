@@ -1,4 +1,4 @@
-# API Serveless
+# API Serveless usando AWS Lambda e AWS API Gateway
 
 ## Passo 1: Instalar e configurar AWS CLI
 
