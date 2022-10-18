@@ -1,13 +1,40 @@
 # API Serveless
 
-## Passo 1: Instalar AWS SAM CLI
+## Passo 1: Instalar e configurar AWS CLI
 
-Seguir os passos da Etapa 4 do tutorial [Instalar AWS SAMCLI](https://docs.aws.amazon.com/pt_br/serverless-application-model/latest/developerguide/serverless-sam-cli-install-linux.html#serverless-sam-cli-install-linux-sam-cli)
+Instalar AWS CLI:
+<pre>
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+unzip awscliv2.zip
+sudo ./aws/install
+aws --version
+</pre>
 
-## Passo 2: Implantar AWS Lambda e AWS API Gateway
+Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/SiteLogin).
+
+<pre>
+aws configure
+</pre>
+
+## Passo 2: Instalar AWS SAM CLI
+
+<pre>
+curl -O "https://github.com/aws/aws-sam-cli/releases/latest/download/aws-sam-cli-linux-x86_64.zip" 
+unzip aws-sam-cli-linux-x86_64.zip -d sam-installation
+sudo ./sam-installation/install
+sam --version
+</pre>
+
+## Passo 3: Implantar AWS Lambda e AWS API Gateway via SAM
 
 <pre>
 git clone https://github.com/mvneves/aws-lambda-python-example
 sam build
 sam deploy --guided
 </pre>
+
+Acessar a interface do [AWS API Gateway](https://us-east-1.console.aws.amazon.com/apigateway) para descobrir a URL da API implantada.
+
+## Passo 4 (Opcional): Criar um novo endpoint para a API
+
+Analisar o código do projeto e criar uma nova chamada para a API.
