@@ -10,7 +10,7 @@ sudo ./aws/install
 aws --version
 </pre>
 
-Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/SiteLogin).
+Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/LMS_Login).
 
 <pre>
 aws configure
