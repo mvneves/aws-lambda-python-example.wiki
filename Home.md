@@ -25,6 +25,8 @@ sudo ./sam-installation/install
 sam --version
 </pre>
 
+[Instalação no macOS](https://docs.aws.amazon.com/pt_br/serverless-application-model/latest/developerguide/serverless-sam-cli-install-mac.html).
+
 ## Passo 3: Implantar AWS Lambda e AWS API Gateway via SAM
 
 <pre>
