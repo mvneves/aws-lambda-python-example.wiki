@@ -36,7 +36,9 @@ sam build
 sam deploy --guided
 </pre>
 
-Acessar a interface do [AWS API Gateway](https://us-east-1.console.aws.amazon.com/apigateway) para descobrir a URL da API implantada.
+Acessar a interface do serviço [AWS CloudFormation](https://us-east-1.console.aws.amazon.com/cloudformation/) para acompanhar a implantação da aplicação.
+
+Após a implantação, acessar a interface do serviço [AWS API Gateway](https://us-east-1.console.aws.amazon.com/apigateway) para descobrir a URL da API implantada.
 
 ## Passo 4 (Opcional): Criar um novo endpoint para a API
 
